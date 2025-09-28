@@ -1,0 +1,51 @@
+{
+  "name": "compiler-toolchain",
+  "version": "1.0.0",
+  "private": true,
+  "main": "production_compiler.py",
+  "type": "commonjs",
+  "scripts": {
+    "start": "python production_compiler.py",
+    "dev": "python production_compiler.py --dev",
+    "build": "npm run security",
+    "security": "npm audit && echo 'Security check completed'",
+    "test": "python test_compiler.py",
+    "deploy": "python deploy.py"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.2",
+    "express-rate-limit": "^7.3.1",
+    "express-validator": "^7.0.1",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^5.1.7",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0",
+    "python": ">=3.8.0"
+  },
+  "keywords": [
+    "compiler",
+    "toolchain",
+    "assembly",
+    "machine-code",
+    "elf",
+    "llvm",
+    "gas-assembler"
+  ],
+  "author": "RawrZ Compiler Team",
+  "license": "MIT"
+}
